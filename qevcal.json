@@ -1,7 +1,7 @@
 {
   "version": 2,
   "minorVersion": 4,
-  "updateAt": "2026-06-25 05:50:08",
+  "updateAt": "2026-08-26 04:35:39",
   "events": [
     {
       "eventName": "VRC養命酒を飲む会",
@@ -199,6 +199,21 @@
       "specialFlag": ""
     },
     {
+      "eventName": "ガンナガン初心者体験会【VRカードゲーム】",
+      "dayOfWeek": 1,
+      "biweekly": 0,
+      "dateInMonth": "",
+      "startTime": 1900,
+      "endTime": 2100,
+      "organizer": "ガンナガン同好会",
+      "joinMethod": 3,
+      "platform": 5,
+      "groupId": "grp_f8a5d514-061e-4758-ae57-82cda23b1f47",
+      "information": "VRChat上で遊べる人気カードゲーム『ガンナガン』の初心者体験会です。\n ガンナガンを初めて触る方に向けてゲームの遊び方をレクチャーします。 \nVR単機勢、デスクトップ勢、無言勢も大歓迎！",
+      "note": "デスクトップ,VR単機の方でも遊べますが、スマホでのプレイは出来ません。",
+      "specialFlag": ""
+    },
+    {
       "eventName": "仮装学生集会",
       "dayOfWeek": 16,
       "biweekly": 10,
@@ -224,21 +239,6 @@
       "joinMethod": 8,
       "platform": 5,
       "groupId": "grp_d3b55a85-1fbf-41de-bc6e-8bc745591859",
-      "information": "",
-      "note": "",
-      "specialFlag": ""
-    },
-    {
-      "eventName": "雑談Bar「イケオジ」",
-      "dayOfWeek": 69,
-      "biweekly": 0,
-      "dateInMonth": "",
-      "startTime": 2030,
-      "endTime": 2145,
-      "organizer": "飛燕_HIEN",
-      "joinMethod": 8,
-      "platform": 5,
-      "groupId": "grp_760a31b7-1cf2-4e61-b27d-99ba6ccd399c",
       "information": "",
       "note": "",
       "specialFlag": ""
@@ -451,6 +451,51 @@
       "groupId": "grp_3e1dd1c4-c555-4477-a39d-96f0bb0469ca",
       "information": "Androidユーザーや初心者と会いたい人が集まって雑談するイベントです\nグループ+で開きますのでグループに加入してインスタンスにお入りください\n詳細は公式X(@suiQ_21)をご確認ください",
       "note": "Android対応アバターの着用を推奨します",
+      "specialFlag": ""
+    },
+    {
+      "eventName": "【初心者大歓迎】ガンナガン ミニ大会&初心者対戦会",
+      "dayOfWeek": 1,
+      "biweekly": 0,
+      "dateInMonth": "",
+      "startTime": 2100,
+      "endTime": 2300,
+      "organizer": "ガンナガン同好会",
+      "joinMethod": 3,
+      "platform": 5,
+      "groupId": "grp_f8a5d514-061e-4758-ae57-82cda23b1f47",
+      "information": "VRChat上で遊べる人気カードゲーム 『ガンナガン』のミニ大会です。\n腕を試したいプレイヤーから、まだまだルールが曖昧な初心者まで大歓迎。 \nまた、初参加限定の超初心者限定の対戦会も同時開催！\nVR単機勢、デスクトップ勢、無言勢の方も是非遊びに来てください。",
+      "note": "デスクトップ,VR単機の方でも遊べますが、スマホでのプレイは出来ません。",
+      "specialFlag": ""
+    },
+    {
+      "eventName": "火曜はガンナガンの日",
+      "dayOfWeek": 4,
+      "biweekly": 0,
+      "dateInMonth": "",
+      "startTime": 2100,
+      "endTime": 2200,
+      "organizer": "ガンナガン同好会",
+      "joinMethod": 2,
+      "platform": 5,
+      "groupId": "grp_f8a5d514-061e-4758-ae57-82cda23b1f47",
+      "information": "VRChatで遊べるカードゲーム『ガンナガン』のカジュアルフリー対戦会です。\n Group Publicにてどなたでも参加できます。 \n途中入退場、出入り自由！1戦だけでも軽く遊んでいきませんか?",
+      "note": "デスクトップ,VR単機の方でも遊べますが、スマホでのプレイは出来ません。",
+      "specialFlag": ""
+    },
+    {
+      "eventName": "VSガンナガン同好会(ジムチャレンジ)",
+      "dayOfWeek": 32,
+      "biweekly": 0,
+      "dateInMonth": "",
+      "startTime": 2100,
+      "endTime": 2300,
+      "organizer": "ガンナガン同好会",
+      "joinMethod": 3,
+      "platform": 5,
+      "groupId": "grp_f8a5d514-061e-4758-ae57-82cda23b1f47",
+      "information": "ガンナガンジムリーダーたちと、6つのルールで対決！\n見事ジムリーダーに勝利すると、オリジナルバッジをプレゼント！\n目指せジムバッジコンプリート！",
+      "note": "デスクトップ,VR単機の方でも遊べますが、スマホでのプレイは出来ません。",
       "specialFlag": ""
     },
     {
@@ -730,12 +775,27 @@
       "dateInMonth": "",
       "startTime": 2200,
       "endTime": 2300,
-      "organizer": "Akyo Cafe and Beerのグループ＋",
+      "organizer": "Akyo Cafe and Beer",
       "joinMethod": 3,
-      "platform": 5,
+      "platform": 7,
       "groupId": "grp_833eecfe-c802-4ece-be35-68960a9c27e3",
-      "information": "Akyoと一緒にまったり過ごせるセルフカフェ＆バーです。\n初参加・お一人様歓迎、途中参加・途中退出OK。\nお気軽にご参加ください！",
+      "information": "Akyoと一緒にまったり過ごせるセルフカフェ＆バーです。初参加・お一人様歓迎、途中参加・途中退出OK。お気軽にご参加ください！",
       "note": "AKCFB.8957。版権・著作権など権利関係が疑われるアバター、重すぎるアバター、過度なエフェクト・大音量SE、過度な露出や巨大サイズなど、イベントの雰囲気に合わないアバターはご遠慮ください。",
+      "specialFlag": ""
+    },
+    {
+      "eventName": "JK酒場",
+      "dayOfWeek": 8,
+      "biweekly": 0,
+      "dateInMonth": "",
+      "startTime": 2200,
+      "endTime": 2330,
+      "organizer": "ちょこ｡",
+      "joinMethod": 3,
+      "platform": 7,
+      "groupId": "grp_ffdf3a44-9560-4e72-840b-090bf031278e",
+      "information": "毎週水曜日22時からオープンする小さなBAR。\nママがJKのBARイベント！「JK酒場」\n1時間みっちゃんJKとお喋りしよ〜！\nアフターありのイベントとなります。\nグループインスタンスでの開催となります。\n\n詳しくは公式X（Twitter）@JKBAR_VRC をご確認ください。",
+      "note": "参加条件\nアバターについて。\n40MB以内のアバター、大きい音が鳴ったり、視界ジャック等のギミックのあるアバター、NSFWに該当するアバター、著作権に抵触するアバターの使用はご遠慮ください。\n\n参加方法\nグループに参加いただき、グループ＋にて5分前にjoin下さい。",
       "specialFlag": ""
     },
     {
