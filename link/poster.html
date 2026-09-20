@@ -11,11 +11,11 @@
     const current = new URL(window.location.href);
     const target = new URL(destination);
 
-    // n -> entry.1887576780 に変換
+    // n -> entry.550343997 に変換
     const n = current.searchParams.get("n");
 
     if (n) {
-      target.searchParams.set("entry.1887576780", n);
+      target.searchParams.set("entry.550343997", n);
     }
 
     window.location.replace(target.toString());
