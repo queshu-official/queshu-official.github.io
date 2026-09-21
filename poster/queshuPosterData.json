@@ -41,12 +41,16 @@
       "ratioY": 2048
     },
     {
-      "group": "grp_3e33cabd-f208-4eba-bca0-df7d3e24814f",
-      "ratioX": 3509,
-      "ratioY": 4961
+      "ratioX": 724,
+      "ratioY": 1024
     }
   ],
   "posterAtlas3": [
+    {
+      "group": "grp_3e33cabd-f208-4eba-bca0-df7d3e24814f",
+      "ratioX": 3509,
+      "ratioY": 4961
+    },
     {
       "group": "grp_77063614-00ea-4639-b851-99b770014121",
       "ratioX": 960,
@@ -61,14 +65,14 @@
       "group": "grp_77ed01e6-4f24-444c-8a84-1a270acd22bc",
       "ratioX": 1341,
       "ratioY": 1896
-    },
+    }
+  ],
+  "posterAtlas4": [
     {
       "group": "grp_6a752c3a-6331-47ed-a525-1f87799f48c2",
       "ratioX": 1920,
       "ratioY": 1080
-    }
-  ],
-  "posterAtlas4": [
+    },
     {
       "group": "grp_03a662ba-ce59-4116-9cd8-065a44b60ce9",
       "ratioX": 630,
@@ -80,6 +84,12 @@
       "ratioY": 1600
     },
     {
+      "ratioX": 724,
+      "ratioY": 1024
+    }
+  ],
+  "posterAtlas5": [
+    {
       "group": "grp_69bf8a69-be35-433d-86d2-8fe5d535fb79",
       "ratioX": 2479,
       "ratioY": 3508
@@ -89,9 +99,7 @@
       "group": "grp_760a31b7-1cf2-4e61-b27d-99ba6ccd399c",
       "ratioX": 595,
       "ratioY": 842
-    }
-  ],
-  "posterAtlas5": [
+    },
     {
       "world": "wrld_95d8e85b-d029-45ec-a278-a3e2e0ac3ff5",
       "group": "grp_1628482c-1ed2-403a-b0f4-fc0d41977dd7",
@@ -102,7 +110,9 @@
       "group": "grp_33d45b7f-0025-492f-94de-6a412e30f547",
       "ratioX": 1536,
       "ratioY": 2048
-    },
+    }
+  ],
+  "posterAtlas6": [
     {
       "group": "grp_c8d97667-5c65-4921-a1a6-e371964e1e91",
       "ratioX": 1448,
@@ -113,14 +123,18 @@
       "group": "grp_bd2ef2fe-6853-49cf-bc6b-8c0f3eb5f14f",
       "ratioX": 1240,
       "ratioY": 1754
-    }
-  ],
-  "posterAtlas6": [
+    },
     {
       "group": "grp_c8870244-1982-486a-838f-69365ba4eec8",
       "ratioX": 480,
       "ratioY": 480
     },
+    {
+      "ratioX": 724,
+      "ratioY": 1024
+    }
+  ],
+  "posterAtlas7": [
     {
       "group": "grp_a1a6fbc6-9921-4a34-abe5-029f342cd352",
       "ratioX": 724,
@@ -136,13 +150,13 @@
       "group": "grp_cc504798-7659-49e7-9ecc-41d199a563fb",
       "ratioX": 1587,
       "ratioY": 2245
-    }
-  ],
-  "posterAtlas7": [
+    },
     {
       "ratioX": 720,
       "ratioY": 1040
-    },
+    }
+  ],
+  "posterAtlas8": [
     {
       "group": "grp_7f00b4df-b48a-4022-af20-81fa31a4b110",
       "ratioX": 1448,
@@ -157,9 +171,13 @@
       "group": "grp_22f1c97c-cef9-44d5-82cd-392e8141ae2b",
       "ratioX": 1080,
       "ratioY": 1920
+    },
+    {
+      "ratioX": 724,
+      "ratioY": 1024
     }
   ],
-  "posterAtlas8": [
+  "posterAtlas9": [
     {
       "group": "grp_760286a4-6230-4b5a-8c88-5f2852971c99",
       "ratioX": 1448,
@@ -181,7 +199,7 @@
       "ratioY": 2000
     }
   ],
-  "posterAtlas9": [
+  "posterAtlas10": [
     {
       "group": "grp_34ca87e0-7ab4-4a55-b9aa-5f502ad493d5",
       "ratioX": 1448,
@@ -198,12 +216,16 @@
       "ratioY": 1350
     },
     {
+      "ratioX": 724,
+      "ratioY": 1024
+    }
+  ],
+  "posterAtlas11": [
+    {
       "group": "grp_63c3fc6b-57ab-4856-b3fd-835b838fa1de",
       "ratioX": 605,
       "ratioY": 1079
-    }
-  ],
-  "posterAtlas10": [
+    },
     {
       "group": "grp_79f55ff5-44e7-4f86-8350-db8be0cc03b5",
       "ratioX": 2894,
@@ -218,14 +240,14 @@
       "group": "grp_6f789c16-a36e-41b6-b7ee-77a884d1f544",
       "ratioX": 1000,
       "ratioY": 1414
-    },
+    }
+  ],
+  "posterAtlas12": [
     {
       "group": "grp_55712cfd-77ab-464f-8174-1483616c0c89",
       "ratioX": 1587,
       "ratioY": 2245
-    }
-  ],
-  "posterAtlas11": [
+    },
     {
       "world": "wrld_de3246fa-9eb4-4f0b-b626-6b2965fd8c68",
       "group": "grp_77a215e3-f8d9-4d87-8f2d-b80edd6be765",
@@ -238,6 +260,12 @@
       "ratioY": 1920
     },
     {
+      "ratioX": 724,
+      "ratioY": 1024
+    }
+  ],
+  "posterAtlas13": [
+    {
       "group": "grp_5b1b6359-2d7e-4f2c-8d17-6215f202fa1e",
       "ratioX": 1000,
       "ratioY": 1500
@@ -246,9 +274,7 @@
       "group": "grp_6160a3be-493e-496b-a427-6e8fab3ff67d",
       "ratioX": 605,
       "ratioY": 941
-    }
-  ],
-  "posterAtlas12": [
+    },
     {
       "world": "wrld_807c0343-8891-448c-bacb-94b56478cb3d",
       "ratioX": 1587,
@@ -259,14 +285,6 @@
       "group": "grp_a569bf8c-3fbe-4816-8a38-5ecc42a5987e",
       "ratioX": 1470,
       "ratioY": 2048
-    },
-    {
-      "ratioX": 0,
-      "ratioY": 0
-    },
-    {
-      "ratioX": 0,
-      "ratioY": 0
     }
   ]
 }
