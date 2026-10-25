@@ -1,7 +1,7 @@
 {
   "version": 2,
   "minorVersion": 4,
-  "updateAt": "2026-08-26 04:35:39",
+  "updateAt": "2026-10-26 06:34:13",
   "events": [
     {
       "eventName": "VRC養命酒を飲む会",
@@ -181,21 +181,6 @@
       "groupId": "grp_bd2ef2fe-6853-49cf-bc6b-8c0f3eb5f14f",
       "information": "",
       "note": "",
-      "specialFlag": ""
-    },
-    {
-      "eventName": "暇な時間帯にゲムワで遊びませんか？【＃暇ゲムワ】",
-      "dayOfWeek": 65,
-      "biweekly": 0,
-      "dateInMonth": "",
-      "startTime": 1500,
-      "endTime": 1700,
-      "organizer": "モル",
-      "joinMethod": 8,
-      "platform": 5,
-      "groupId": "grp_5b1b6359-2d7e-4f2c-8d17-6215f202fa1e",
-      "information": "",
-      "note": "土日祝のいずれか開催。詳細はグループポストなどを確認。",
       "specialFlag": ""
     },
     {
@@ -539,21 +524,6 @@
       "joinMethod": 3,
       "platform": 5,
       "groupId": "grp_760286a4-6230-4b5a-8c88-5f2852971c99",
-      "information": "",
-      "note": "",
-      "specialFlag": ""
-    },
-    {
-      "eventName": "裏盃喫茶大狼組Cosplay Cafe",
-      "dayOfWeek": 1,
-      "biweekly": 5,
-      "dateInMonth": "",
-      "startTime": 2200,
-      "endTime": 2300,
-      "organizer": "HIMSAMAs",
-      "joinMethod": 3,
-      "platform": 5,
-      "groupId": "grp_a5f27324-f267-44dc-ad7b-a71a07b07162",
       "information": "",
       "note": "",
       "specialFlag": ""
