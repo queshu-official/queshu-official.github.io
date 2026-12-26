@@ -1,7 +1,7 @@
 {
   "version": 2,
   "minorVersion": 4,
-  "updateAt": "2026-08-26 04:35:39",
+  "updateAt": "2026-12-11 18:37:14",
   "events": [
     {
       "eventName": "VRC養命酒を飲む会",
@@ -181,21 +181,6 @@
       "groupId": "grp_bd2ef2fe-6853-49cf-bc6b-8c0f3eb5f14f",
       "information": "",
       "note": "",
-      "specialFlag": ""
-    },
-    {
-      "eventName": "暇な時間帯にゲムワで遊びませんか？【＃暇ゲムワ】",
-      "dayOfWeek": 65,
-      "biweekly": 0,
-      "dateInMonth": "",
-      "startTime": 1500,
-      "endTime": 1700,
-      "organizer": "モル",
-      "joinMethod": 8,
-      "platform": 5,
-      "groupId": "grp_5b1b6359-2d7e-4f2c-8d17-6215f202fa1e",
-      "information": "",
-      "note": "土日祝のいずれか開催。詳細はグループポストなどを確認。",
       "specialFlag": ""
     },
     {
@@ -439,21 +424,6 @@
       "specialFlag": ""
     },
     {
-      "eventName": "水曜Quest初心者の集い",
-      "dayOfWeek": 8,
-      "biweekly": 0,
-      "dateInMonth": "",
-      "startTime": 2100,
-      "endTime": 2200,
-      "organizer": "児玉ひかり",
-      "joinMethod": 3,
-      "platform": 5,
-      "groupId": "grp_3e1dd1c4-c555-4477-a39d-96f0bb0469ca",
-      "information": "Androidユーザーや初心者と会いたい人が集まって雑談するイベントです\nグループ+で開きますのでグループに加入してインスタンスにお入りください\n詳細は公式X(@suiQ_21)をご確認ください",
-      "note": "Android対応アバターの着用を推奨します",
-      "specialFlag": ""
-    },
-    {
       "eventName": "【初心者大歓迎】ガンナガン ミニ大会&初心者対戦会",
       "dayOfWeek": 1,
       "biweekly": 0,
@@ -539,21 +509,6 @@
       "joinMethod": 3,
       "platform": 5,
       "groupId": "grp_760286a4-6230-4b5a-8c88-5f2852971c99",
-      "information": "",
-      "note": "",
-      "specialFlag": ""
-    },
-    {
-      "eventName": "裏盃喫茶大狼組Cosplay Cafe",
-      "dayOfWeek": 1,
-      "biweekly": 5,
-      "dateInMonth": "",
-      "startTime": 2200,
-      "endTime": 2300,
-      "organizer": "HIMSAMAs",
-      "joinMethod": 3,
-      "platform": 5,
-      "groupId": "grp_a5f27324-f267-44dc-ad7b-a71a07b07162",
       "information": "",
       "note": "",
       "specialFlag": ""
@@ -827,6 +782,21 @@
       "information": "「今日もお疲れ様！生き延びてえらい！」という言葉を合言葉に一日の終わりに開催する「おかえり」が待っている集会です。毎日22時から開催しています！（金曜日と土曜日は23時）\n雑談したり、会場に設置されたアイテムで遊んだり、集会の雰囲気を楽しんだりと自由な集会です！",
       "note": "本日の集会担当は日によって異なります。\n詳しくはX公式アカウント( @ikinobite_erai )をチェック。\n\n【禁止事項】\n・高負荷のアバターや過度のパーティクル・大音量を発生するもの、\n・過度な露出およびセンシティブなアバターそれに準するもの・行為\n・暴力的行為",
       "specialFlag": 9
+    },
+    {
+      "eventName": "Barハテノバ",
+      "dayOfWeek": 42,
+      "biweekly": 0,
+      "dateInMonth": "",
+      "startTime": 2300,
+      "endTime": 0,
+      "organizer": "Pulsuco",
+      "joinMethod": 3,
+      "platform": 7,
+      "groupId": "grp_c4e2acc0-96bc-4b82-b845-da4aaeb5f32d",
+      "information": "洞窟の中に作られた、落ち着いた雰囲気のBARです。\n\nお酒を飲みながら、来てくれた人同士で雑談したり、ゆっくり過ごしたりすることを目的としています。\n\nXで#hatenobaと調べてもらうとお店の雰囲気がつかめます",
+      "note": "開催回ごとに曜日が異なります。詳細は公式X @hatenoba8108 まで。",
+      "specialFlag": ""
     },
     {
       "eventName": "誰でも神絵師交流会",
