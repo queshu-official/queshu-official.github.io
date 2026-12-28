@@ -33,13 +33,21 @@ body {
     height: auto;
 }
 
+.title_pop {
+    display: block;
+    width: 65%;
+    transform: translateY(-6%);
+    height: auto;
+    margin: 0 auto;
+}
+
 .content, .block {
     width: 75%;
     margin: 0 auto;
 }
 
 .content {
-    margin-top: min(20px, 2.5vh);
+    margin-top: 0.5vh;
     font-weight: bold;
 }
 
@@ -50,11 +58,11 @@ body {
 }
 
 .solo {
-    height: initial;
-    border-radius: 9999px;
-    background: rgba(244,245,247,0.67);
     margin: 1% auto;
     word-break: keep-all;
+}
+
+.solo a {
     padding: 1.15vh;
 }
 
@@ -66,14 +74,33 @@ ul {
 li {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
-    align-items: center;
-    padding: 0.25em;
     width: 25%;
     min-height: 4vw;
-    border-radius: 9999px;
-    background: rgba(244,245,247,0.67);
     margin: 1% auto;
     list-style: none;
+}
+
+.menu a {
+    padding: 0.25em;
+}
+
+.content a {
+    display: block;
+    align-content: center;
+    border-radius: 9999px;
+    background-color: rgba(244,245,247,0.67);
+    transition: background-color 150ms ease;
+}
+
+@media (hover: hover) {
+    .content a:hover {
+        background-color: rgba(255,255,255,0.9);
+    }
+}
+
+.content a:focus-visible {
+    outline: 2px solid #245782;
+    outline-offset: 2px;
 }
 
 
@@ -81,8 +108,8 @@ li {
        screen and (orientation: landscape) and (pointer: coarse) and (max-width: 1366px) {
 
     #title {
-        width: min(72%, 115vh);
-        width: min(72%, 115svh);
+        width: min(72%, 90vh);
+        width: min(72%, 90svh);
     }
 
     .content, .block {
@@ -108,9 +135,24 @@ li {
     }
 }
 
+@media screen and (orientation: landscape) and (max-height: 500px) {
+    .title_pop {
+        width: 80%;
+    }
+}
+
 @media screen and (orientation: portrait) {
 
-    #title, .content, .block {
+    #title {
+        width: min(90%, 56vh, 48rem);
+        width: min(90%, 56svh, 48rem);
+    }
+
+    .title_pop {
+        width: 86%;
+    }
+
+    .content, .block {
         width: 90%;
         max-width: min(48rem, 72vh);
         max-width: min(48rem, 72svh);
@@ -127,13 +169,16 @@ li {
 
     li {
         width: initial;
-        min-height: min(8vh, 6rem);
-        min-height: min(8svh, 6rem);
+        min-height: min(7vh, 6rem);
+        min-height: min(7svh, 6rem);
         font-size: 0.9em;
     }
 
-    .solo {
+    .solo a {
         padding: 0.5em;
+    }
+
+    .solo {
         font-size: 0.75em;
     }
 
