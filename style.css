@@ -4,17 +4,23 @@ body {
     font-weight: 400;
     font-style: normal;
     background-image: url(queshu_visual.png);
+    background-image: image-set(
+        url(queshu_visual.avif) type("image/avif"),
+        url(queshu_visual.png) type("image/png")
+    );
     background-position: center center;
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: cover;
-    position: absolute;
-    top: 12vh;
-    left: 0;
-    right: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+    min-height: 100vh;
+    min-height: 100svh;
+    overflow-wrap: anywhere;
     text-align: center;
     color: #333333;
-    font-size: 1.25vw;
+    font-size: max(0.75rem, 1.25vw);
 }
 
 #title {
@@ -22,9 +28,19 @@ body {
     width: 60%;
 }
 
-.content {
+.title_image {
+    width: 100%;
+    height: auto;
+}
+
+.content, .block {
     width: 75%;
-    margin: 20px auto;
+    margin: 0 auto;
+}
+
+.content {
+    margin-top: min(20px, 2.5vh);
+    font-weight: bold;
 }
 
 .block {
@@ -32,10 +48,7 @@ body {
     background: rgba(244,245,247,0.67);
     border-radius: 9999px;
 }
-.menu {
-    margin: 0px auto;
-    font-weight: bold;
-}
+
 .solo {
     height: initial;
     border-radius: 9999px;
@@ -51,9 +64,12 @@ ul {
 }
 
 li {
-    padding-top: 1.15vw;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    padding: 0.25em;
     width: 25%;
-    height: 4vw;
+    min-height: 4vw;
     border-radius: 9999px;
     background: rgba(244,245,247,0.67);
     margin: 1% auto;
@@ -61,17 +77,48 @@ li {
 }
 
 
-@media screen and (max-width: 768px) and (orientation: portrait) {
+@media screen and (orientation: landscape) and (max-width: 1199px),
+       screen and (orientation: landscape) and (pointer: coarse) and (max-width: 1366px) {
 
     #title {
-        margin: 0 auto;
-        width: 90%;
+        width: min(72%, 115vh);
+        width: min(72%, 115svh);
+    }
+
+    .content, .block {
+        width: 92%;
     }
 
     .content {
-        font-size: 6vw;
+        font-size: clamp(0.8125rem, 1.85vw, 1.25rem);
+    }
+
+    li {
+        width: 31%;
+        min-height: 3em;
+        margin: min(1%, 1vh) auto;
+    }
+
+    .solo {
+        margin: min(1%, 1vh) auto;
+    }
+
+    .block {
+        font-size: clamp(0.75rem, 1.5vw, 1rem);
+    }
+}
+
+@media screen and (orientation: portrait) {
+
+    #title, .content, .block {
         width: 90%;
-        margin: 20px auto;
+        max-width: min(48rem, 72vh);
+        max-width: min(48rem, 72svh);
+    }
+
+    .content {
+        font-size: clamp(1rem, min(6vw, 3.35vh), 2rem);
+        font-size: clamp(1rem, min(6vw, 3.35svh), 2rem);
     }
 
     ul {
@@ -80,26 +127,19 @@ li {
 
     li {
         width: initial;
-        height: 8vh;
-        padding: 1.15vh;
+        min-height: min(8vh, 6rem);
+        min-height: min(8svh, 6rem);
         font-size: 0.9em;
     }
 
     .solo {
-        border-radius: 9999px;
-        background: rgba(244,245,247,0.67);
-        word-break: keep-all;
         padding: 0.5em;
         font-size: 0.75em;
-        text-align: center;
-        vertical-align: middle;
-        height: auto;
-        box-sizing: border-box;
-        white-space: normal;
     }
 
     .block {
-        font-size: 3vw;
+        font-size: clamp(0.6875rem, min(3vw, 2vh), 1.125rem);
+        font-size: clamp(0.6875rem, min(3vw, 2svh), 1.125rem);
     }
 
     _::-webkit-full-page-media, _:future, :root .solo {
