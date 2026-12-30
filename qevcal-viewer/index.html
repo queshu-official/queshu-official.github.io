@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>Android・iOS対応定期イベントカレンダー - Quest日本集会場</title>
+  <meta name="description" content="Quest日本集会場のAndroid・iOS対応定期イベントカレンダーです。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+1:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="qevcal-viewer.css">
+  <script type="module" src="qevcal-viewer.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1><img src="qevcal_web_logo.svg" width="408" height="72" alt="Android・iOS対応 定期イベントカレンダー"></h1>
+      <button id="about" aria-label="このカレンダーについて" title="このカレンダーについて"><img src="qevcal_web_infobutton.svg" alt=""></button>
+      <a class="logo" href="../">
+        <span lang="en">Presented by</span>
+        <img src="../queshulogo_vector.svg" alt="Quest日本集会場">
+      </a>
+    </header>
+    <div class="tools">
+      <input type="search" id="search" aria-label="イベント名・主催者で検索" placeholder="イベント名・主催者で検索" autocomplete="off">
+      <label hidden><input type="checkbox" id="ios">iOS対応イベントのみ</label>
+      <time id="today"></time>
+    </div>
+    <div id="events" tabindex="0" aria-label="イベント一覧" role="region">読み込み中…</div>
+    <template id="versionError">
+      <div class="empty" role="alert">
+        <h2>カレンダーを表示できません</h2>
+        <p>ビューアーと掲載データのバージョンが対応していません。<br>ページ下部のバージョン情報を添えて、クエ集公式Discordまでお問い合わせください。</p>
+        <a class="link" href="https://discord.gg/nGsTrKvbZv" target="_blank" rel="noopener noreferrer">公式Discordで問い合わせる ↗</a>
+      </div>
+    </template>
+    <nav aria-label="表示切替">
+      <button data-view="daily" aria-pressed="true">今日<br>明日</button>
+      <button data-view="0">日</button>
+      <button data-view="1">月</button>
+      <button data-view="2">火</button>
+      <button data-view="3">水</button>
+      <button data-view="4">木</button>
+      <button data-view="5">金</button>
+      <button data-view="6">土</button>
+      <button data-view="other">毎日<br>その他</button>
+    </nav>
+    <footer>
+      <a href="https://discord.gg/nGsTrKvbZv">イベントの応募・修正は公式Discordへ ↗</a>
+      <small id="update"></small>
+    </footer>
+  </main>
+
+  <dialog id="detail" aria-labelledby="name">
+    <form method="dialog"><button>もどる</button></form>
+    <h2 id="name"></h2>
+    <p id="schedule"></p>
+    <div id="platforms"></div>
+    <h3>主催者名</h3>
+    <p id="organizer"></p>
+    <h3>インスタンス種別</h3>
+    <p id="join"></p>
+    <a id="group" class="link" target="_blank" rel="noopener noreferrer">グループリンクを開く ↗</a>
+    <section><h3>説明</h3><p id="information"></p></section>
+    <section><h3>備考</h3><p id="note"></p></section>
+  </dialog>
+
+  <dialog id="help" aria-labelledby="helpTitle">
+    <form method="dialog"><button>もどる</button></form>
+    <h2 id="helpTitle">このカレンダーについて</h2>
+    <p>Android（Quest・Pico4含む）およびiOS版VRChatで参加可能な定期イベントを紹介するカレンダーです。</p>
+    <p>掲載情報の募集・審査は、ワールド「Quest日本集会場」（クエ集）の運営チームが行っています。</p>
+
+    <h3>使い方</h3>
+    <ul>
+      <li>「今日・明日」には日本時間で開催中のイベントと明日までの予定が表示されます。「これから開催！」は開始まで1時間以内です。</li>
+      <li>下の曜日ボタンで定期開催の一覧に切り替えます。毎日開催や曜日指定のないイベントは「毎日・その他」で探せます。</li>
+      <li>イベントを選ぶと参加方法や説明が開きます。開催状況は主催者のお知らせもご確認ください。</li>
+    </ul>
+    <div id="legend"></div>
+
+    <h3>カレンダー掲載依頼・お問い合わせ</h3>
+    <p>掲載依頼、掲載内容の変更・削除依頼、各種お問い合わせは「クエ集」公式Discordサーバーで受け付けています。</p>
+    <p><strong>※PCのみ対応のイベントは掲載を受け付けません。</strong>あらかじめご了承ください。</p>
+    <div class="help-links">
+      <a class="link" href="https://discord.gg/nGsTrKvbZv" target="_blank" rel="noopener noreferrer">公式Discordで依頼・問い合わせ ↗</a>
+      <a class="link" href="https://queshu.booth.pm/items/8281665" target="_blank" rel="noopener noreferrer">BOOTHでカレンダーを見る ↗</a>
+    </div>
+
+    <details>
+      <summary>ご注意</summary>
+      <ul>
+        <li>当カレンダーに掲載されている情報については、正確性・最新性を保証するものではありません。ご利用は各自の責任にてお願いいたします。</li>
+        <li>本カレンダーアセットおよび、カレンダー掲載情報の利用により生じたいかなる損害についても、クエ集運営チームは一切の責任を負いません。</li>
+        <li>本カレンダーはモバイル版（Android・iOS）ユーザー向けの情報を掲載しています。PCから当カレンダー記載のイベントに参加される場合は、Android・iOS対応アバターを着用するなどモバイル版ユーザーへのご配慮をお願いいたします。</li>
+      </ul>
+    </details>
+    <details hidden><summary>クレジット</summary><p id="credit"></p></details>
+  </dialog>
+</body>
+</html>
