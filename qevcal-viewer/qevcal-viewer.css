@@ -1,5 +1,4 @@
 :root {
-  --atlas: url("qevcal_ui_atlas.png");
   --lime: #b9db48;
   --green: #476011;
   --glass: #ffffff80;
@@ -114,12 +113,13 @@ header { gap: clamp(16px, 3vw, 36px); }
   content: "";
   width: 24px;
   height: 24px;
-  /* 2048 × 1024 のアトラスの下端に並ぶ 64px アイコン */
-  background: var(--atlas) var(--x) 99.896% / 3200% 1600% no-repeat;
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
 }
-.Android { --x: 55.595%; }
-.iOS { --x: 59.325%; }
-.Windows { --x: 51.815%; }
+.Android::before { background-image: url("qevcal_android.png"); }
+.iOS::before { background-image: url("qevcal_ios.png"); }
+.Windows::before { background-image: url("qevcal_windows.png"); }
 
 .event, nav button { background: linear-gradient(105deg, #ffffffdf, #eeeeeed9); }
 nav { display: grid; grid-template-columns: 1.45fr repeat(7, 1fr) 1.45fr; gap: 6px; }
