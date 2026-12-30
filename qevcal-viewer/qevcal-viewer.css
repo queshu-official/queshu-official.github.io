@@ -54,9 +54,9 @@ header, .tools, footer, .badges, .badges span {
   align-items: center;
   gap: 12px;
 }
-h1 { width: 408px; min-width: 0; }
+h1 { width: 408px; min-width: 0; margin-left: clamp(4px, 1vw, 12px); padding-block: clamp(4px, .8vw, 8px); }
 h1 img { display: block; width: 100%; height: auto; }
-header { gap: clamp(16px, 3vw, 36px); }
+header { gap: clamp(8px, 2.5vw, 36px); }
 .logo { text-decoration: none; font-size: clamp(10px, 1.2vw, 13px); line-height: 1.2; }
 .logo img { display: block; width: clamp(100px, 17vw, 175px); }
 #about {
@@ -64,7 +64,7 @@ header { gap: clamp(16px, 3vw, 36px); }
   padding: 0;
   background: transparent;
   border-radius: 50%;
-  width: clamp(44px, 7vw, 72px);
+  width: clamp(52px, 11vw, 72px);
   flex: none;
 }
 #about img { display: block; width: 100%; aspect-ratio: 1; }
@@ -168,9 +168,9 @@ li + li { margin-top: .5rem; }
 }
 @media (max-width: 560px) {
   main { padding: 10px 6px; }
-  header, .tools { padding: 0 4px; gap: 6px; }
+  .tools { padding: 0 4px; gap: 6px; }
   .logo img { width: 24vw; }
-  #about { width: 40px; }
+  header { padding: 0 4px; gap: 8px; }
   .tools { flex-wrap: wrap; font-size: .8rem; }
   #search { flex: 1; width: auto; padding: 9px 6px; }
   label:not([hidden]) { order: 3; width: 100%; }
