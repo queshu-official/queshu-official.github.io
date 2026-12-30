@@ -1,4 +1,4 @@
 User-agent: *
 Disallow: /other/
 Disallow: /poster/
-Disallow: qevcal-viewer.html
+Disallow: /qevcal-viewer.html
